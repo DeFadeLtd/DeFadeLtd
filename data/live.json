@@ -1,138 +1,138 @@
 {
- "stamp": "11 Dec 2026",
+ "stamp": "12 Dec 2026",
  "survival": {
   "shares": {
    "ruggedOfFlagged": 78.4
   },
   "current": {
    "survival_1h": 99.3,
-   "survival_6h": 90.3,
+   "survival_6h": 90.4,
    "survival_24h": 61.1,
    "survival_7d": 28.5,
    "survival_30d": 16.1,
-   "median_lifespan_hours": 32.6
+   "median_lifespan_hours": 32.7
   }
  },
  "heatmap": {
   "days": 30,
   "hourOfDay": [
    {
-    "activity": 96,
-    "highRisk": 0.36,
-    "bundled": 0.838
-   },
-   {
-    "activity": 62,
-    "highRisk": 0.356,
-    "bundled": 0.812
-   },
-   {
-    "activity": 52,
-    "highRisk": 0.364,
-    "bundled": 0.847
-   },
-   {
-    "activity": 52,
-    "highRisk": 0.363,
-    "bundled": 0.803
-   },
-   {
-    "activity": 44,
-    "highRisk": 0.268,
-    "bundled": 0.847
-   },
-   {
-    "activity": 54,
-    "highRisk": 0.302,
-    "bundled": 0.85
-   },
-   {
-    "activity": 48,
-    "highRisk": 0.301,
-    "bundled": 0.771
-   },
-   {
-    "activity": 55,
-    "highRisk": 0.264,
-    "bundled": 0.804
-   },
-   {
-    "activity": 45,
-    "highRisk": 0.279,
-    "bundled": 0.768
-   },
-   {
-    "activity": 56,
-    "highRisk": 0.19,
-    "bundled": 0.76
-   },
-   {
-    "activity": 55,
-    "highRisk": 0.235,
-    "bundled": 0.8
-   },
-   {
-    "activity": 59,
-    "highRisk": 0.281,
-    "bundled": 0.768
-   },
-   {
-    "activity": 51,
-    "highRisk": 0.314,
-    "bundled": 0.728
-   },
-   {
-    "activity": 59,
-    "highRisk": 0.222,
-    "bundled": 0.747
-   },
-   {
-    "activity": 70,
-    "highRisk": 0.293,
-    "bundled": 0.764
-   },
-   {
-    "activity": 98,
-    "highRisk": 0.33,
-    "bundled": 0.784
-   },
-   {
     "activity": 100,
-    "highRisk": 0.261,
-    "bundled": 0.819
+    "highRisk": 0.35,
+    "bundled": 0.833
    },
    {
-    "activity": 63,
-    "highRisk": 0.268,
-    "bundled": 0.828
+    "activity": 58,
+    "highRisk": 0.333,
+    "bundled": 0.815
    },
    {
-    "activity": 72,
-    "highRisk": 0.252,
-    "bundled": 0.767
-   },
-   {
-    "activity": 73,
-    "highRisk": 0.319,
-    "bundled": 0.8
-   },
-   {
-    "activity": 90,
-    "highRisk": 0.388,
-    "bundled": 0.753
-   },
-   {
-    "activity": 57,
-    "highRisk": 0.319,
-    "bundled": 0.811
+    "activity": 49,
+    "highRisk": 0.35,
+    "bundled": 0.813
    },
    {
     "activity": 50,
+    "highRisk": 0.369,
+    "bundled": 0.795
+   },
+   {
+    "activity": 44,
+    "highRisk": 0.266,
+    "bundled": 0.85
+   },
+   {
+    "activity": 51,
+    "highRisk": 0.316,
+    "bundled": 0.846
+   },
+   {
+    "activity": 48,
+    "highRisk": 0.294,
+    "bundled": 0.781
+   },
+   {
+    "activity": 55,
+    "highRisk": 0.274,
+    "bundled": 0.806
+   },
+   {
+    "activity": 45,
+    "highRisk": 0.288,
+    "bundled": 0.777
+   },
+   {
+    "activity": 53,
+    "highRisk": 0.179,
+    "bundled": 0.753
+   },
+   {
+    "activity": 56,
+    "highRisk": 0.227,
+    "bundled": 0.783
+   },
+   {
+    "activity": 58,
+    "highRisk": 0.278,
+    "bundled": 0.755
+   },
+   {
+    "activity": 49,
+    "highRisk": 0.31,
+    "bundled": 0.73
+   },
+   {
+    "activity": 58,
+    "highRisk": 0.215,
+    "bundled": 0.725
+   },
+   {
+    "activity": 64,
+    "highRisk": 0.295,
+    "bundled": 0.741
+   },
+   {
+    "activity": 80,
+    "highRisk": 0.332,
+    "bundled": 0.773
+   },
+   {
+    "activity": 69,
+    "highRisk": 0.284,
+    "bundled": 0.803
+   },
+   {
+    "activity": 65,
+    "highRisk": 0.267,
+    "bundled": 0.814
+   },
+   {
+    "activity": 74,
+    "highRisk": 0.255,
+    "bundled": 0.769
+   },
+   {
+    "activity": 72,
+    "highRisk": 0.311,
+    "bundled": 0.793
+   },
+   {
+    "activity": 91,
+    "highRisk": 0.39,
+    "bundled": 0.739
+   },
+   {
+    "activity": 57,
     "highRisk": 0.326,
+    "bundled": 0.805
+   },
+   {
+    "activity": 49,
+    "highRisk": 0.331,
     "bundled": 0.823
    },
    {
-    "activity": 42,
+    "activity": 43,
     "highRisk": 0.279,
     "bundled": 0.879
    }
