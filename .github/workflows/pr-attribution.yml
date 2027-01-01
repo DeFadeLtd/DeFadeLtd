@@ -1,0 +1,54 @@
+name: pr-attribution
+
+# Pull requests, issues and comments carry no tool attribution. The cloud
+# coding session's GitHub gateway appends a footer to every text it writes and
+# again on every edit, so the session cannot remove it; this does, on GitHub's
+# side (.github/scripts/strip-pr-attribution.js). A pull request that is
+# opened, edited or reopened is cleaned at once, and so is an issue or a
+# comment that carries the footer; a push to main or a manual run sweeps every
+# one the repository has.
+#
+# It runs on pull_request, not on pull_request_target: GitHub blocks that one
+# in public repositories since 2026-12-02, and every run ended before its
+# first step. A pull request from a fork gets a read-only token, so it waits
+# for the next sweep.
+on:
+  pull_request:
+    types: [opened, edited, reopened]
+  issues:
+    types: [opened, edited]
+  issue_comment:
+    types: [created, edited]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: pr-attribution-${{ github.event.comment.id || github.event.issue.number || github.event.pull_request.number || 'sweep' }}
+  cancel-in-progress: false
+
+jobs:
+  strip:
+    if: >-
+      ${{ github.event.pull_request && github.event.pull_request.head.repo.full_name == github.repository
+      || github.event.issue && contains(github.event.comment.body || github.event.issue.body, 'claude')
+      || github.event_name == 'push' || github.event_name == 'workflow_dispatch' }}
+    runs-on: ubuntu-latest
+    # The script stops a sweep by itself at 25 minutes.
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - name: Strip the attribution
+        run: node .github/scripts/strip-pr-attribution.js
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          ITEM: ${{ github.event.comment.id && format('issues/comments/{0}', github.event.comment.id) || github.event.issue.number && format('issues/{0}', github.event.issue.number) || github.event.pull_request.number && format('issues/{0}', github.event.pull_request.number) || '' }}
